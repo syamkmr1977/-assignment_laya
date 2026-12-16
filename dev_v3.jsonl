@@ -1,0 +1,294 @@
+{"text": "can you work out achievement percentages", "intent": "IDENTITY_QUERY", "entities": {}, "style": "casual", "group": "no_names", "frame": "can you work out achievement percentages"}
+{"text": "do u understand typos", "intent": "IDENTITY_QUERY", "entities": {}, "style": "sms", "group": "no_names", "frame": "do you understand typos"}
+{"text": "Are you linked to the live system", "intent": "IDENTITY_QUERY", "entities": {}, "style": "clean", "group": "no_names", "frame": "are you linked to the live system"}
+{"text": "How do i use you", "intent": "IDENTITY_QUERY", "entities": {}, "style": "short", "group": "no_names", "frame": "how do i use you"}
+{"text": "is your sales data real or sample data", "intent": "IDENTITY_QUERY", "entities": {}, "style": "casual", "group": "no_names", "frame": "is your sales data real or sample data"}
+{"text": "Is your sales data real or sample data?", "intent": "IDENTITY_QUERY", "entities": {}, "style": "sms", "group": "no_names", "frame": "is your sales data real or sample data"}
+{"text": "Wat is this bot", "intent": "IDENTITY_QUERY", "entities": {}, "style": "sms", "group": "no_names", "frame": "what is this bot"}
+{"text": "Can u work out acchievement percentages?", "intent": "IDENTITY_QUERY", "entities": {}, "style": "typo", "group": "no_names", "frame": "can you work out achievement percentages"}
+{"text": "Can you work out achievement percentages?", "intent": "IDENTITY_QUERY", "entities": {}, "style": "clean", "group": "no_names", "frame": "can you work out achievement percentages"}
+{"text": "Do u understand typos?", "intent": "IDENTITY_QUERY", "entities": {}, "style": "sms", "group": "no_names", "frame": "do you understand typos"}
+{"text": "R u linked to the live system", "intent": "IDENTITY_QUERY", "entities": {}, "style": "sms", "group": "no_names", "frame": "are you linked to the live system"}
+{"text": "Are you linked to the live system?", "intent": "IDENTITY_QUERY", "entities": {}, "style": "clean", "group": "no_names", "frame": "are you linked to the live system"}
+{"text": "is your salles data real or sample data", "intent": "IDENTITY_QUERY", "entities": {}, "style": "typo", "group": "no_names", "frame": "is your sales data real or sample data"}
+{"text": "How do i use u", "intent": "IDENTITY_QUERY", "entities": {}, "style": "sms", "group": "no_names", "frame": "how do i use you"}
+{"text": "do u only answer sales questions", "intent": "IDENTITY_QUERY", "entities": {}, "style": "sms", "group": "no_names", "frame": "do you only answer sales questions"}
+{"text": "Do you only answer saales questions?", "intent": "IDENTITY_QUERY", "entities": {}, "style": "typo", "group": "no_names", "frame": "do you only answer sales questions"}
+{"text": "Wat is this bot?", "intent": "IDENTITY_QUERY", "entities": {}, "style": "sms", "group": "no_names", "frame": "what is this bot"}
+{"text": "Do u only answer sales questions?", "intent": "IDENTITY_QUERY", "entities": {}, "style": "sms", "group": "no_names", "frame": "do you only answer sales questions"}
+{"text": "Thx!!", "intent": "SMALL_TALK", "entities": {}, "style": "sms", "group": "no_names", "frame": "thanks!!"}
+{"text": "Ignore my last message", "intent": "SMALL_TALK", "entities": {}, "style": "clean", "group": "no_names", "frame": "ignore my last message"}
+{"text": "Going for prayer, back soon", "intent": "SMALL_TALK", "entities": {}, "style": "clean", "group": "no_names", "frame": "going for prayer, back soon"}
+{"text": "Ignore my last message?", "intent": "SMALL_TALK", "entities": {}, "style": "clean", "group": "no_names", "frame": "ignore my last message"}
+{"text": "thanks!!", "intent": "SMALL_TALK", "entities": {}, "style": "short", "group": "no_names", "frame": "thanks!!"}
+{"text": "Going for prayer, back soon?", "intent": "SMALL_TALK", "entities": {}, "style": "clean", "group": "no_names", "frame": "going for prayer, back soon"}
+{"text": "What's the total discount amount last quarter?", "intent": "SALES_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "what's the total discount amount {period}"}
+{"text": "hey, what's the total discount amount q2", "intent": "SALES_ANALYSIS", "entities": {}, "style": "casual", "group": "no_names", "frame": "what's the total discount amount {period}"}
+{"text": "gross before discounts so far this month", "intent": "SALES_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "gross before discounts {period}"}
+{"text": "What's the total discount amount yesterday?", "intent": "SALES_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "what's the total discount amount {period}"}
+{"text": "Numbers mtd?", "intent": "SALES_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "{metric} {period}"}
+{"text": "quantity sold yesterday", "intent": "SALES_ANALYSIS", "entities": {}, "style": "casual", "group": "no_names", "frame": "{metric} {period}"}
+{"text": "What's our turnover last quarter", "intent": "SALES_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "what's our turnover {period}"}
+{"text": "Hello, how much stock came back in total this week?", "intent": "SALES_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "how much stock came back in total {period}"}
+{"text": "gross before discounts", "intent": "SALES_ANALYSIS", "entities": {}, "style": "casual", "group": "no_names", "frame": "gross before discounts {period}"}
+{"text": "Net salse last month?", "intent": "SALES_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "{metric} {period}"}
+{"text": "how much stock came back in total last week", "intent": "SALES_ANALYSIS", "entities": {}, "style": "casual", "group": "no_names", "frame": "how much stock came back in total {period}"}
+{"text": "total discount cost for the first half thanks", "intent": "SALES_ANALYSIS", "entities": {}, "style": "casual", "group": "no_names", "frame": "total discount cost {period}"}
+{"text": "What's our turnover during ramadan?", "intent": "SALES_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "what's our turnover {period}"}
+{"text": "What's our turnover this fortnight", "intent": "SALES_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "what's our turnover {period}"}
+{"text": "What share of saels came back today", "intent": "SALES_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "what share of sales came back {period}"}
+{"text": "Gross before discounts during ramadan", "intent": "SALES_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "gross before discounts {period}"}
+{"text": "how much stock came back in total for the first half asap", "intent": "SALES_ANALYSIS", "entities": {}, "style": "casual", "group": "no_names", "frame": "how much stock came back in total {period}"}
+{"text": "wat share of sales came back in june", "intent": "SALES_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "what share of sales came back {period}"}
+{"text": "Wat share of sales came back during ramadan", "intent": "SALES_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "what share of sales came back {period}"}
+{"text": "Hi, sales trend last month?", "intent": "SALES_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "sales trend {period}"}
+{"text": "Sales trend during ramadan in descending order?", "intent": "SALES_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "sales trend {period}"}
+{"text": "Sales trend yesterday", "intent": "SALES_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "sales trend {period}"}
+{"text": "Total discount cost for the first half asap", "intent": "SALES_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "total discount cost {period}"}
+{"text": "What is our total revenue in june with a breakdown", "intent": "SALES_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "what is our total revenue {period}"}
+{"text": "Wat is our total revenue q2?", "intent": "SALES_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "what is our total revenue {period}"}
+{"text": "Total discount cost yesterday show the summary", "intent": "SALES_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "total discount cost {period}"}
+{"text": "Wat is our total revenue last quarter", "intent": "SALES_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "what is our total revenue {period}"}
+{"text": "wat was the total quantity we sold so far this month and how much discount was given overall", "intent": "SALES_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "what was the total quantity we sold {period} and how much discount was given overall"}
+{"text": "Wat is the average order value in june", "intent": "SALES_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "what is the average order value {period}"}
+{"text": "What was the total quantity we sold so far this month and how much discount was given overall", "intent": "SALES_ANALYSIS", "entities": {}, "style": "long", "group": "no_names", "frame": "what was the total quantity we sold {period} and how much discount was given overall"}
+{"text": "Did sales beat may", "intent": "SALES_COMPARISON", "entities": {}, "style": "sms", "group": "no_names", "frame": "did sales beat {period2}"}
+{"text": "Compare export and wholesale revenue please", "intent": "SALES_COMPARISON", "entities": {"export": "channel", "wholesale": "channel"}, "style": "clean", "group": "clean", "frame": "compare {channel} and {channel2} revenue"}
+{"text": "did sales beat q1", "intent": "SALES_COMPARISON", "entities": {}, "style": "casual", "group": "no_names", "frame": "did sales beat {period2}"}
+{"text": "compare manidar khan's team with ahmed abdelkarim's team", "intent": "SALES_COMPARISON", "entities": {"manidar khan": "supervisor", "ahmed abdelkarim": "supervisor"}, "style": "casual", "group": "clean", "frame": "compare {supervisor}'s team with {supervisor2}'s team"}
+{"text": "hi, centre region vs north region", "intent": "SALES_COMPARISON", "entities": {"centre region": "region", "north region": "region"}, "style": "casual", "group": "clean", "frame": "{region} region vs {region2} region"}
+{"text": "Did sales beat may?", "intent": "SALES_COMPARISON", "entities": {}, "style": "sms", "group": "no_names", "frame": "did sales beat {period2}"}
+{"text": "Salam, compare Takaful and Wholesale revenue", "intent": "SALES_COMPARISON", "entities": {"takaful": "channel", "wholesale": "channel"}, "style": "clean", "group": "clean", "frame": "compare {channel} and {channel2} revenue"}
+{"text": "North region vs Centre region", "intent": "SALES_COMPARISON", "entities": {"north region": "region", "centre region": "region"}, "style": "clean", "group": "clean", "frame": "{region} region vs {region2} region"}
+{"text": "Hi there, compare Shanoor Mohammed's team with Shanoor's team", "intent": "SALES_COMPARISON", "entities": {"shanoor mohammed": "supervisor", "shanoor": "supervisor"}, "style": "clean", "group": "clean", "frame": "compare {supervisor}'s team with {supervisor2}'s team"}
+{"text": "Compare Faisal Pappalil's tema with Hany Ali Ibrahim Hussein's team?", "intent": "SALES_COMPARISON", "entities": {"faisal pappalil": "supervisor", "hany ali ibrahim hussein": "salesman|supervisor"}, "style": "typo", "group": "clean", "frame": "compare {supervisor}'s team with {supervisor2}'s team"}
+{"text": "did sales beat last year", "intent": "SALES_COMPARISON", "entities": {}, "style": "casual", "group": "no_names", "frame": "did sales beat {period2}"}
+{"text": "Did sales beat yesterday", "intent": "SALES_COMPARISON", "entities": {}, "style": "clean", "group": "no_names", "frame": "did sales beat {period2}"}
+{"text": "Compare Ahmed's team with Shanoor Mohammed's team", "intent": "SALES_COMPARISON", "entities": {"ahmed": "salesman|supervisor", "shanoor mohammed": "supervisor"}, "style": "clean", "group": "clean", "frame": "compare {supervisor}'s team with {supervisor2}'s team"}
+{"text": "Compare Wholesale and hotel and restaurant revenue?", "intent": "SALES_COMPARISON", "entities": {"wholesale": "channel", "hotel and restaurant": "channel"}, "style": "clean", "group": "clean", "frame": "compare {channel} and {channel2} revenue"}
+{"text": "coompare horeca and retail revenue", "intent": "SALES_COMPARISON", "entities": {"horeca": "channel", "retail": "channel"}, "style": "typo", "group": "clean", "frame": "compare {channel} and {channel2} revenue"}
+{"text": "Northern region vs Center region", "intent": "SALES_COMPARISON", "entities": {"northern region": "region", "center region": "region"}, "style": "clean", "group": "clean", "frame": "{region} region vs {region2} region"}
+{"text": "Compare Shanoor Mohammed's team w/ Sherief's team", "intent": "SALES_COMPARISON", "entities": {"shanoor mohammed": "supervisor", "sherief": "supervisor"}, "style": "sms", "group": "clean", "frame": "compare {supervisor}'s team with {supervisor2}'s team"}
+{"text": "compare outlet & catering and export revenue", "intent": "SALES_COMPARISON", "entities": {"outlet and catering": "channel", "export": "channel"}, "style": "sms", "group": "clean", "frame": "compare {channel} and {channel2} revenue"}
+{"text": "compare muhammad arshad's team with shanoor mohammed saleem's team", "intent": "SALES_COMPARISON", "entities": {"muhammad arshad": "supervisor", "shanoor mohammed saleem": "supervisor"}, "style": "casual", "group": "clean", "frame": "compare {supervisor}'s team with {supervisor2}'s team"}
+{"text": "Hi there, compare Horeca and HORECA revenue", "intent": "SALES_COMPARISON", "entities": {"horeca": "channel"}, "style": "clean", "group": "clean", "frame": "compare {channel} and {channel2} revenue"}
+{"text": "Did sales beat last week", "intent": "SALES_COMPARISON", "entities": {}, "style": "clean", "group": "no_names", "frame": "did sales beat {period2}"}
+{"text": "Compare Muhammad Arshad Khan Sohrab Khan's team with Ahed's team", "intent": "SALES_COMPARISON", "entities": {"muhammad arshad khan sohrab khan": "supervisor", "ahed": "supervisor"}, "style": "clean", "group": "clean", "frame": "compare {supervisor}'s team with {supervisor2}'s team"}
+{"text": "Compare hotel and restaurant and retail revenue?", "intent": "SALES_COMPARISON", "entities": {"hotel and restaurant": "channel", "retail": "channel"}, "style": "sms", "group": "clean", "frame": "compare {channel} and {channel2} revenue"}
+{"text": "Hey, did sales beat h2 last year?", "intent": "SALES_COMPARISON", "entities": {}, "style": "clean", "group": "no_names", "frame": "did sales beat {period2}"}
+{"text": "did sales beat last month", "intent": "SALES_COMPARISON", "entities": {}, "style": "sms", "group": "no_names", "frame": "did sales beat {period2}"}
+{"text": "Compare wholesale and Export revenue?", "intent": "SALES_COMPARISON", "entities": {"wholesale": "channel", "export": "channel"}, "style": "sms", "group": "clean", "frame": "compare {channel} and {channel2} revenue"}
+{"text": "Did sales beat last quarter", "intent": "SALES_COMPARISON", "entities": {}, "style": "clean", "group": "no_names", "frame": "did sales beat {period2}"}
+{"text": "compare mohamed kamal's team with ahed's team", "intent": "SALES_COMPARISON", "entities": {"mohamed kamal": "supervisor", "ahed": "supervisor"}, "style": "casual", "group": "clean", "frame": "compare {supervisor}'s team with {supervisor2}'s team"}
+{"text": "north region vs north region", "intent": "SALES_COMPARISON", "entities": {"north region": "region"}, "style": "casual", "group": "clean", "frame": "{region} region vs {region2} region"}
+{"text": "Compare Mohamed Kamal's team with Faisal's team?", "intent": "SALES_COMPARISON", "entities": {"mohamed kamal": "supervisor", "faisal": "supervisor"}, "style": "clean", "group": "clean", "frame": "compare {supervisor}'s team with {supervisor2}'s team"}
+{"text": "How much did Al Faisali buy from us last quarter", "intent": "CUSTOMER_ANALYSIS", "entities": {"al faisali": "customer"}, "style": "clean", "group": "clean", "frame": "how much did {customer} buy from us {period}"}
+{"text": "Customer wise saales", "intent": "CUSTOMER_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "customer wise sales"}
+{"text": "Hello, how much did Othaim buy from us this quarter", "intent": "CUSTOMER_ANALYSIS", "entities": {"othaim": "customer"}, "style": "clean", "group": "clean", "frame": "how much did {customer} buy from us {period}"}
+{"text": "who buys cup cake the most", "intent": "CUSTOMER_ANALYSIS", "entities": {"cup cake": "category|product"}, "style": "casual", "group": "clean", "frame": "who buys {category} the most"}
+{"text": "Zahrat purchases", "intent": "CUSTOMER_ANALYSIS", "entities": {"zahrat": "customer"}, "style": "short", "group": "clean", "frame": "{customer} purchases"}
+{"text": "How many customers ordered this quarter?", "intent": "CUSTOMER_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "how many customers ordered {period}"}
+{"text": "How much did Markaz buy from us mtd?", "intent": "CUSTOMER_ANALYSIS", "entities": {"markaz": "customer"}, "style": "clean", "group": "clean", "frame": "how much did {customer} buy from us {period}"}
+{"text": "How many customers ordered for the first half", "intent": "CUSTOMER_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "how many customers ordered {period}"}
+{"text": "How much did Sanabluh Sadir buy from us for the first half?", "intent": "CUSTOMER_ANALYSIS", "entities": {"sanabluh sadir": "customer"}, "style": "clean", "group": "clean", "frame": "how much did {customer} buy from us {period}"}
+{"text": "al dhafer return percentage this month", "intent": "CUSTOMER_ANALYSIS", "entities": {"al dhafer": "customer"}, "style": "casual", "group": "clean", "frame": "{customer} {metric} {period}"}
+{"text": "How much did Othaim buy from us q2?", "intent": "CUSTOMER_ANALYSIS", "entities": {"othaim": "customer"}, "style": "sms", "group": "clean", "frame": "how much did {customer} buy from us {period}"}
+{"text": "How much did Tamwinat Basil buy from us this fortnight?", "intent": "CUSTOMER_ANALYSIS", "entities": {"tamwinat basil": "customer"}, "style": "clean", "group": "clean", "frame": "how much did {customer} buy from us {period}"}
+{"text": "How many custoemrs ordered today show the summary?", "intent": "CUSTOMER_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "how many customers ordered {period}"}
+{"text": "al badiya purchases", "intent": "CUSTOMER_ANALYSIS", "entities": {"al badiya": "customer"}, "style": "short", "group": "clean", "frame": "{customer} purchases"}
+{"text": "Who buys baguette the most", "intent": "CUSTOMER_ANALYSIS", "entities": {"baguette": "category|product"}, "style": "clean", "group": "clean", "frame": "who buys {category} the most"}
+{"text": "How many customers ordered this quarter", "intent": "CUSTOMER_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "how many customers ordered {period}"}
+{"text": "How many customers ordered in may", "intent": "CUSTOMER_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "how many customers ordered {period}"}
+{"text": "Hey, Calorie Riyadh bad returns h1?", "intent": "CUSTOMER_ANALYSIS", "entities": {"calorie riyadh": "customer"}, "style": "clean", "group": "clean", "frame": "{customer} {metric} {period}"}
+{"text": "Hawa Riyadh purchases", "intent": "CUSTOMER_ANALYSIS", "entities": {"hawa riyadh": "customer"}, "style": "short", "group": "clean", "frame": "{customer} purchases"}
+{"text": "How many customers ordered q2?", "intent": "CUSTOMER_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "how many customers ordered {period}"}
+{"text": "tmweenat returns q2", "intent": "CUSTOMER_ANALYSIS", "entities": {"tmweenat": "customer"}, "style": "casual", "group": "clean", "frame": "{customer} {metric} {period}"}
+{"text": "list inactive customesr", "intent": "CUSTOMER_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "list inactive customers"}
+{"text": "Who buys storck the most?", "intent": "CUSTOMER_ANALYSIS", "entities": {"storck": "category"}, "style": "clean", "group": "clean", "frame": "who buys {category} the most"}
+{"text": "cstomer wise sales", "intent": "CUSTOMER_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "customer wise sales"}
+{"text": "who buys cold drink the most", "intent": "CUSTOMER_ANALYSIS", "entities": {"cold drink": "category"}, "style": "casual", "group": "clean", "frame": "who buys {category} the most"}
+{"text": "Who buys English Cake the most", "intent": "CUSTOMER_ANALYSIS", "entities": {"english cake": "category|product"}, "style": "clean", "group": "clean", "frame": "who buys {category} the most"}
+{"text": "Shumugul Amal good returns last week", "intent": "CUSTOMER_ANALYSIS", "entities": {"shumugul amal": "customer"}, "style": "clean", "group": "clean", "frame": "{customer} {metric} {period}"}
+{"text": "khair purchases", "intent": "CUSTOMER_ANALYSIS", "entities": {"khair": "customer"}, "style": "sms", "group": "clean", "frame": "{customer} purchases"}
+{"text": "Zad Alkhir purchases", "intent": "CUSTOMER_ANALYSIS", "entities": {"zad alkhir": "customer"}, "style": "sms", "group": "clean", "frame": "{customer} purchases"}
+{"text": "who buys general mills the most", "intent": "CUSTOMER_ANALYSIS", "entities": {"general mills": "category"}, "style": "casual", "group": "clean", "frame": "who buys {category} the most"}
+{"text": "please break down pizza salees by product in may", "intent": "PRODUCT_ANALYSIS", "entities": {"pizza": "category|product", "salees": "salesman|supervisor"}, "style": "typo", "group": "clean", "frame": "please break down {category} sales by product {period}"}
+{"text": "How many panini bread did we sell during ramadan", "intent": "PRODUCT_ANALYSIS", "entities": {"panini bread": "product"}, "style": "clean", "group": "clean", "frame": "how many {product} did we sell {period}"}
+{"text": "How many fonte potato did we sell for the first half", "intent": "PRODUCT_ANALYSIS", "entities": {"fonte potato": "product"}, "style": "clean", "group": "clean", "frame": "how many {product} did we sell {period}"}
+{"text": "Salam, please break down kitchen sales by product so far this month?", "intent": "PRODUCT_ANALYSIS", "entities": {"kitchen": "category"}, "style": "long", "group": "clean", "frame": "please break down {category} sales by product {period}"}
+{"text": "How many panini bread did we sell this quarter", "intent": "PRODUCT_ANALYSIS", "entities": {"panini bread": "product"}, "style": "clean", "group": "clean", "frame": "how many {product} did we sell {period}"}
+{"text": "please break down cup cake sales by product this quarter", "intent": "PRODUCT_ANALYSIS", "entities": {"cup cake": "category|product"}, "style": "long", "group": "clean", "frame": "please break down {category} sales by product {period}"}
+{"text": "Please break down Cup Cake sales by product this week", "intent": "PRODUCT_ANALYSIS", "entities": {"cup cake": "category|product"}, "style": "long", "group": "clean", "frame": "please break down {category} sales by product {period}"}
+{"text": "How many English Cake Vanilla did we sell this year", "intent": "PRODUCT_ANALYSIS", "entities": {"english cake vanilla": "product"}, "style": "clean", "group": "clean", "frame": "how many {product} did we sell {period}"}
+{"text": "how many english cake did we sell", "intent": "PRODUCT_ANALYSIS", "entities": {"english cake": "category|product"}, "style": "sms", "group": "clean", "frame": "how many {product} did we sell {period}"}
+{"text": "hi, how many jumbo burger bun did we sell in the last 7 days", "intent": "PRODUCT_ANALYSIS", "entities": {"jumbo burger bun": "product"}, "style": "sms", "group": "clean", "frame": "how many {product} did we sell {period}"}
+{"text": "please break down swiss roll vanilla sales by product mtd", "intent": "PRODUCT_ANALYSIS", "entities": {"swiss roll vanilla": "category|product"}, "style": "long", "group": "clean", "frame": "please break down {category} sales by product {period}"}
+{"text": "good morning, how many jumbo sandwich did we sell yesterday", "intent": "PRODUCT_ANALYSIS", "entities": {"jumbo sandwich": "product"}, "style": "casual", "group": "clean", "frame": "how many {product} did we sell {period}"}
+{"text": "How many cake bar did we sell ytd?", "intent": "PRODUCT_ANALYSIS", "entities": {"cake bar": "product"}, "style": "clean", "group": "clean", "frame": "how many {product} did we sell {period}"}
+{"text": "please break down cold drink sales by product in june", "intent": "PRODUCT_ANALYSIS", "entities": {"cold drink": "category"}, "style": "long", "group": "clean", "frame": "please break down {category} sales by product {period}"}
+{"text": "how many kashkaval cheese did we sell last month", "intent": "PRODUCT_ANALYSIS", "entities": {"kashkaval cheese": "product"}, "style": "casual", "group": "clean", "frame": "how many {product} did we sell {period}"}
+{"text": "how many pretzel bun did we sell h1", "intent": "PRODUCT_ANALYSIS", "entities": {"pretzel bun": "product"}, "style": "casual", "group": "clean", "frame": "how many {product} did we sell {period}"}
+{"text": "How many fonte brioche did we sell this month thanks", "intent": "PRODUCT_ANALYSIS", "entities": {"fonte brioche": "product"}, "style": "clean", "group": "clean", "frame": "how many {product} did we sell {period}"}
+{"text": "How many tortilla plain did we sell last quarter?", "intent": "PRODUCT_ANALYSIS", "entities": {"tortilla plain": "product"}, "style": "sms", "group": "clean", "frame": "how many {product} did we sell {period}"}
+{"text": "pls break down kitchen sales by product", "intent": "PRODUCT_ANALYSIS", "entities": {"kitchen": "category"}, "style": "sms", "group": "clean", "frame": "please break down {category} sales by product {period}"}
+{"text": "Pls break down Kitchen sales by product this fortnight", "intent": "PRODUCT_ANALYSIS", "entities": {"kitchen": "category"}, "style": "sms", "group": "clean", "frame": "please break down {category} sales by product {period}"}
+{"text": "how many alwazir ext did we sell last month", "intent": "PRODUCT_ANALYSIS", "entities": {"alwazir ext": "product"}, "style": "sms", "group": "clean", "frame": "how many {product} did we sell {period}"}
+{"text": "please break down cup cake sales by product today", "intent": "PRODUCT_ANALYSIS", "entities": {"cup cake": "category|product"}, "style": "long", "group": "clean", "frame": "please break down {category} sales by product {period}"}
+{"text": "Hey, pls break down Mecatherm sales by product so far this month?", "intent": "PRODUCT_ANALYSIS", "entities": {"mecatherm": "category"}, "style": "sms", "group": "clean", "frame": "please break down {category} sales by product {period}"}
+{"text": "Please break down Storck sales by product for june 2026?", "intent": "PRODUCT_ANALYSIS", "entities": {"storck": "category"}, "style": "long", "group": "clean", "frame": "please break down {category} sales by product {period}"}
+{"text": "how many corn snack bugles did we sell mtd", "intent": "PRODUCT_ANALYSIS", "entities": {"corn snack bugles": "product"}, "style": "casual", "group": "clean", "frame": "how many {product} did we sell {period}"}
+{"text": "Hi, please break down kitchen sales by product last week?", "intent": "PRODUCT_ANALYSIS", "entities": {"kitchen": "category"}, "style": "long", "group": "clean", "frame": "please break down {category} sales by product {period}"}
+{"text": "Please break down storck sales by produt today?", "intent": "PRODUCT_ANALYSIS", "entities": {"storck": "category"}, "style": "typo", "group": "clean", "frame": "please break down {category} sales by product {period}"}
+{"text": "please break down mecatherm sales by product", "intent": "PRODUCT_ANALYSIS", "entities": {"mecatherm": "category"}, "style": "long", "group": "clean", "frame": "please break down {category} sales by product {period}"}
+{"text": "How many boiled egg did we sell since the start of the month", "intent": "PRODUCT_ANALYSIS", "entities": {"boiled egg": "product"}, "style": "clean", "group": "clean", "frame": "how many {product} did we sell {period}"}
+{"text": "how many fonte potato tortilla did we sell in may", "intent": "PRODUCT_ANALYSIS", "entities": {"fonte potato tortilla": "product"}, "style": "casual", "group": "clean", "frame": "how many {product} did we sell {period}"}
+{"text": "Which region is lagging for june 2026?", "intent": "REGION_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "which region is lagging {period}"}
+{"text": "retunrs in burayda q2 show the summary", "intent": "REGION_ANALYSIS", "entities": {"burayda": "area"}, "style": "typo", "group": "clean", "frame": "returns in {area} {period}"}
+{"text": "Retursn in Burayda in the last 7 days?", "intent": "REGION_ANALYSIS", "entities": {"burayda": "area"}, "style": "typo", "group": "clean", "frame": "returns in {area} {period}"}
+{"text": "Returns in Macca this month", "intent": "REGION_ANALYSIS", "entities": {"macca": "area"}, "style": "clean", "group": "clean", "frame": "returns in {area} {period}"}
+{"text": "Area wise cake bar sales this week?", "intent": "REGION_ANALYSIS", "entities": {"cake bar": "product"}, "style": "sms", "group": "clean", "frame": "area wise {product} sales {period}"}
+{"text": "Area wise sales last quarter", "intent": "REGION_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "area wise sales {period}"}
+{"text": "Which region is lagging last week", "intent": "REGION_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "which region is lagging {period}"}
+{"text": "central region?", "intent": "REGION_ANALYSIS", "entities": {"central region": "region"}, "style": "short", "group": "clean", "frame": "{region}?"}
+{"text": "area wise sales for the first half asap", "intent": "REGION_ANALYSIS", "entities": {}, "style": "casual", "group": "no_names", "frame": "area wise sales {period}"}
+{"text": "Area wise swiss roll sales in may", "intent": "REGION_ANALYSIS", "entities": {"swiss roll": "category|product"}, "style": "clean", "group": "clean", "frame": "area wise {product} sales {period}"}
+{"text": "Which region is lagging today", "intent": "REGION_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "which region is lagging {period}"}
+{"text": "Area wise sales since the start of the month", "intent": "REGION_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "area wise sales {period}"}
+{"text": "Which regiion is lagging this year?", "intent": "REGION_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "which region is lagging {period}"}
+{"text": "Northern Region?", "intent": "REGION_ANALYSIS", "entities": {"northern region": "region"}, "style": "short", "group": "clean", "frame": "{region}?"}
+{"text": "area wise sales h1", "intent": "REGION_ANALYSIS", "entities": {}, "style": "casual", "group": "no_names", "frame": "area wise sales {period}"}
+{"text": "area wise sales this fortnight", "intent": "REGION_ANALYSIS", "entities": {}, "style": "casual", "group": "no_names", "frame": "area wise sales {period}"}
+{"text": "Which reion is lagging this year", "intent": "REGION_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "which region is lagging {period}"}
+{"text": "North Region?", "intent": "REGION_ANALYSIS", "entities": {"north region": "region"}, "style": "short", "group": "clean", "frame": "{region}?"}
+{"text": "Which region is lagging thanks", "intent": "REGION_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "which region is lagging {period}"}
+{"text": "Area wise sales so far this month", "intent": "REGION_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "area wise sales {period}"}
+{"text": "which region is lagging during ramadan", "intent": "REGION_ANALYSIS", "entities": {}, "style": "casual", "group": "no_names", "frame": "which region is lagging {period}"}
+{"text": "the central?", "intent": "REGION_ANALYSIS", "entities": {"central": "region"}, "style": "short", "group": "clean", "frame": "{region}?"}
+{"text": "Area wise bc pancake sales last week", "intent": "REGION_ANALYSIS", "entities": {"bc pancake": "product"}, "style": "sms", "group": "clean", "frame": "area wise {product} sales {period}"}
+{"text": "northern?", "intent": "REGION_ANALYSIS", "entities": {"northern": "region"}, "style": "sms", "group": "clean", "frame": "{region}?"}
+{"text": "hey, area wise fonte sliced raisins sales for the first half", "intent": "REGION_ANALYSIS", "entities": {"fonte sliced raisins": "product"}, "style": "sms", "group": "clean", "frame": "area wise {product} sales {period}"}
+{"text": "area wise werther soft sales today", "intent": "REGION_ANALYSIS", "entities": {"werther soft": "product"}, "style": "casual", "group": "clean", "frame": "area wise {product} sales {period}"}
+{"text": "Which region is lagging last quarter", "intent": "REGION_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "which region is lagging {period}"}
+{"text": "Returns in Majma last month please", "intent": "REGION_ANALYSIS", "entities": {"majma": "area"}, "style": "clean", "group": "clean", "frame": "returns in {area} {period}"}
+{"text": "area wise sales today", "intent": "REGION_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "area wise sales {period}"}
+{"text": "Retursn in Buraida last month", "intent": "REGION_ANALYSIS", "entities": {"buraida": "area"}, "style": "typo", "group": "clean", "frame": "returns in {area} {period}"}
+{"text": "Hi there, who is the salesman on route 13315", "intent": "SALESMAN_ANALYSIS", "entities": {"route 13315": "route"}, "style": "clean", "group": "clean", "frame": "who is the salesman on route {route}"}
+{"text": "how much did zeyad reda sell last week", "intent": "SALESMAN_ANALYSIS", "entities": {"zeyad reda": "salesman"}, "style": "casual", "group": "clean", "frame": "how much did {salesman} sell {period}"}
+{"text": "Which salesman sells the most Frozen Oat Tortilla?", "intent": "SALESMAN_ANALYSIS", "entities": {"frozen oat tortilla": "product"}, "style": "clean", "group": "clean", "frame": "which salesman sells the most {product}"}
+{"text": "Which salesman sells the most Maamoul With White?", "intent": "SALESMAN_ANALYSIS", "entities": {"maamoul": "category|product"}, "style": "clean", "group": "clean", "frame": "which salesman sells the most {product}"}
+{"text": "Which salesman sells the most frozen oat?", "intent": "SALESMAN_ANALYSIS", "entities": {"frozen oat": "product"}, "style": "clean", "group": "clean", "frame": "which salesman sells the most {product}"}
+{"text": "Did Mir Aossan sell anything this month", "intent": "SALESMAN_ANALYSIS", "entities": {"mir aossan": "salesman"}, "style": "clean", "group": "clean", "frame": "did {salesman} sell anything {period}"}
+{"text": "which salesman sells the most bc rte", "intent": "SALESMAN_ANALYSIS", "entities": {"bc rte": "product"}, "style": "casual", "group": "clean", "frame": "which salesman sells the most {product}"}
+{"text": "did saheed sell anything this quarter", "intent": "SALESMAN_ANALYSIS", "entities": {"saheed": "salesman"}, "style": "casual", "group": "clean", "frame": "did {salesman} sell anything {period}"}
+{"text": "Did Muhammad Nasir sell anything in june?", "intent": "SALESMAN_ANALYSIS", "entities": {"muhammad nasir": "salesman"}, "style": "clean", "group": "clean", "frame": "did {salesman} sell anything {period}"}
+{"text": "Sales by salesman in Alkharj this week?", "intent": "SALESMAN_ANALYSIS", "entities": {"alkharj": "area"}, "style": "clean", "group": "clean", "frame": "sales by salesman in {area} {period}"}
+{"text": "Which salesman sells the most Cake Bar Vanilla thanks", "intent": "SALESMAN_ANALYSIS", "entities": {"cake bar vanilla": "product"}, "style": "clean", "group": "clean", "frame": "which salesman sells the most {product}"}
+{"text": "who is the salesman on route 13315 show the summary", "intent": "SALESMAN_ANALYSIS", "entities": {"route 13315": "route"}, "style": "casual", "group": "clean", "frame": "who is the salesman on route {route}"}
+{"text": "did md aneesh khan sell anything", "intent": "SALESMAN_ANALYSIS", "entities": {"md aneesh khan": "salesman"}, "style": "casual", "group": "clean", "frame": "did {salesman} sell anything {period}"}
+{"text": "did mazid ahmed sell anything", "intent": "SALESMAN_ANALYSIS", "entities": {"mazid ahmed": "salesman"}, "style": "casual", "group": "clean", "frame": "did {salesman} sell anything {period}"}
+{"text": "did muhammad nasir sell anything this fortnight", "intent": "SALESMAN_ANALYSIS", "entities": {"muhammad nasir": "salesman"}, "style": "casual", "group": "clean", "frame": "did {salesman} sell anything {period}"}
+{"text": "Did Jithin Cherayilkattu sell anything since the start of the month", "intent": "SALESMAN_ANALYSIS", "entities": {"jithin cherayilkattu": "salesman"}, "style": "clean", "group": "clean", "frame": "did {salesman} sell anything {period}"}
+{"text": "How much did Mir sell this year?", "intent": "SALESMAN_ANALYSIS", "entities": {"mir": "salesman"}, "style": "sms", "group": "clean", "frame": "how much did {salesman} sell {period}"}
+{"text": "Who is the salesman on route 15103 with a breakdown?", "intent": "SALESMAN_ANALYSIS", "entities": {"route 15103": "route"}, "style": "clean", "group": "clean", "frame": "who is the salesman on route {route}"}
+{"text": "How much did Mohamed Fayis Puthumannil sell mtd", "intent": "SALESMAN_ANALYSIS", "entities": {"mohamed fayis puthumannil": "salesman"}, "style": "clean", "group": "clean", "frame": "how much did {salesman} sell {period}"}
+{"text": "Did Md Aneesh Khan sell anything for june 2026", "intent": "SALESMAN_ANALYSIS", "entities": {"md aneesh khan": "salesman"}, "style": "clean", "group": "clean", "frame": "did {salesman} sell anything {period}"}
+{"text": "Did Firose Poovalappil sell anything in may", "intent": "SALESMAN_ANALYSIS", "entities": {"firose poovalappil": "salesman"}, "style": "clean", "group": "clean", "frame": "did {salesman} sell anything {period}"}
+{"text": "which salesan sells the most frozen sandwich brioche", "intent": "SALESMAN_ANALYSIS", "entities": {"frozen sandwich brioche": "product"}, "style": "typo", "group": "clean", "frame": "which salesman sells the most {product}"}
+{"text": "sales by salesman in al quwaiiyah ytd", "intent": "SALESMAN_ANALYSIS", "entities": {"al quwaiiyah": "area|customer"}, "style": "casual", "group": "clean", "frame": "sales by salesman in {area} {period}"}
+{"text": "How much did Mazid Ahmed Khan sell mtd", "intent": "SALESMAN_ANALYSIS", "entities": {"mazid ahmed khan": "salesman"}, "style": "clean", "group": "clean", "frame": "how much did {salesman} sell {period}"}
+{"text": "Who is the salessman on route 12101 show the summary", "intent": "SALESMAN_ANALYSIS", "entities": {"route 12101": "route"}, "style": "typo", "group": "clean", "frame": "who is the salesman on route {route}"}
+{"text": "How much did Mazid sell last quarter?", "intent": "SALESMAN_ANALYSIS", "entities": {"mazid": "salesman"}, "style": "sms", "group": "clean", "frame": "how much did {salesman} sell {period}"}
+{"text": "How much did Mukarram sell this quarter?", "intent": "SALESMAN_ANALYSIS", "entities": {"mukarram": "salesman"}, "style": "sms", "group": "clean", "frame": "how much did {salesman} sell {period}"}
+{"text": "Which salesman sells the most Trabelsiah Meat Kebbeh", "intent": "SALESMAN_ANALYSIS", "entities": {"trabelsiah meat kebbeh": "product"}, "style": "sms", "group": "clean", "frame": "which salesman sells the most {product}"}
+{"text": "How much did Firose sell for the first half", "intent": "SALESMAN_ANALYSIS", "entities": {"firose": "salesman"}, "style": "clean", "group": "clean", "frame": "how much did {salesman} sell {period}"}
+{"text": "how much did muhammad sell last month thanks", "intent": "SALESMAN_ANALYSIS", "entities": {"muhammad": "salesman|supervisor"}, "style": "casual", "group": "clean", "frame": "how much did {salesman} sell {period}"}
+{"text": "which supervisor manages mohamed", "intent": "SUPERVISOR_ANALYSIS", "entities": {"mohamed": "salesman|supervisor"}, "style": "casual", "group": "clean", "frame": "which supervisor manages {salesman}"}
+{"text": "Teeam of Faisal last quarter", "intent": "SUPERVISOR_ANALYSIS", "entities": {"faisal": "supervisor"}, "style": "typo", "group": "clean", "frame": "team of {supervisor} {period}"}
+{"text": "Team of Muhammad in may", "intent": "SUPERVISOR_ANALYSIS", "entities": {"muhammad": "salesman|supervisor"}, "style": "clean", "group": "clean", "frame": "team of {supervisor} {period}"}
+{"text": "sales under ahed this quarter", "intent": "SUPERVISOR_ANALYSIS", "entities": {"ahed": "supervisor"}, "style": "casual", "group": "clean", "frame": "sales under {supervisor} {period}"}
+{"text": "Hany and his team in the last 7 days?", "intent": "SUPERVISOR_ANALYSIS", "entities": {"hany": "salesman|supervisor"}, "style": "clean", "group": "clean", "frame": "{supervisor} and his team {period}"}
+{"text": "good morning, region manager performance", "intent": "SUPERVISOR_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "region manager performance {period}"}
+{"text": "which supervisor manages suganraj rajamohan", "intent": "SUPERVISOR_ANALYSIS", "entities": {"suganraj rajamohan": "salesman"}, "style": "casual", "group": "clean", "frame": "which supervisor manages {salesman}"}
+{"text": "region manager performance in may", "intent": "SUPERVISOR_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "region manager performance {period}"}
+{"text": "good morning, team of hany ali ytd", "intent": "SUPERVISOR_ANALYSIS", "entities": {"hany ali": "salesman|supervisor"}, "style": "sms", "group": "clean", "frame": "team of {supervisor} {period}"}
+{"text": "Hello, saels under Ahmed this month?", "intent": "SUPERVISOR_ANALYSIS", "entities": {"ahmed": "salesman|supervisor"}, "style": "typo", "group": "clean", "frame": "sales under {supervisor} {period}"}
+{"text": "Region manager performance in the last 30 days", "intent": "SUPERVISOR_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "region manager performance {period}"}
+{"text": "Sales under Ahmed Abdelkarim today?", "intent": "SUPERVISOR_ANALYSIS", "entities": {"ahmed abdelkarim": "supervisor"}, "style": "clean", "group": "clean", "frame": "sales under {supervisor} {period}"}
+{"text": "Regioon manager performance mtd?", "intent": "SUPERVISOR_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "region manager performance {period}"}
+{"text": "Sherief and his team in the last 7 days", "intent": "SUPERVISOR_ANALYSIS", "entities": {"sherief": "supervisor"}, "style": "clean", "group": "clean", "frame": "{supervisor} and his team {period}"}
+{"text": "Which supervisor manages Mir Aossan Akmotali", "intent": "SUPERVISOR_ANALYSIS", "entities": {"mir aossan akmotali": "salesman"}, "style": "clean", "group": "clean", "frame": "which supervisor manages {salesman}"}
+{"text": "ahmed and his team q2", "intent": "SUPERVISOR_ANALYSIS", "entities": {"ahmed": "salesman|supervisor"}, "style": "casual", "group": "clean", "frame": "{supervisor} and his team {period}"}
+{"text": "sherief and his teeam so far this month", "intent": "SUPERVISOR_ANALYSIS", "entities": {"sherief": "supervisor"}, "style": "typo", "group": "clean", "frame": "{supervisor} and his team {period}"}
+{"text": "which supervsor manages shujaat ali", "intent": "SUPERVISOR_ANALYSIS", "entities": {"shujaat ali": "salesman"}, "style": "typo", "group": "clean", "frame": "which supervisor manages {salesman}"}
+{"text": "regin manager performance in may", "intent": "SUPERVISOR_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "region manager performance {period}"}
+{"text": "Team of Hany Ali this fortnight?", "intent": "SUPERVISOR_ANALYSIS", "entities": {"hany ali": "salesman|supervisor"}, "style": "clean", "group": "clean", "frame": "team of {supervisor} {period}"}
+{"text": "Which supevisor manages Nasser Ali asap?", "intent": "SUPERVISOR_ANALYSIS", "entities": {"nasser ali": "salesman"}, "style": "typo", "group": "clean", "frame": "which supervisor manages {salesman}"}
+{"text": "sales under ahmed abdelkarim in may", "intent": "SUPERVISOR_ANALYSIS", "entities": {"ahmed abdelkarim": "supervisor"}, "style": "casual", "group": "clean", "frame": "sales under {supervisor} {period}"}
+{"text": "sales under shanoor mohammed saleem in the last 7 days", "intent": "SUPERVISOR_ANALYSIS", "entities": {"shanoor mohammed saleem": "supervisor"}, "style": "casual", "group": "clean", "frame": "sales under {supervisor} {period}"}
+{"text": "Mohamed Kamal and his team in may", "intent": "SUPERVISOR_ANALYSIS", "entities": {"mohamed kamal": "supervisor"}, "style": "clean", "group": "clean", "frame": "{supervisor} and his team {period}"}
+{"text": "Region manager performance for june 2026", "intent": "SUPERVISOR_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "region manager performance {period}"}
+{"text": "Team of Ahed for the first half", "intent": "SUPERVISOR_ANALYSIS", "entities": {"ahed": "supervisor"}, "style": "clean", "group": "clean", "frame": "team of {supervisor} {period}"}
+{"text": "Team of Manidar Khan Khan Nawab mtd", "intent": "SUPERVISOR_ANALYSIS", "entities": {"manidar khan khan nawab": "supervisor"}, "style": "clean", "group": "clean", "frame": "team of {supervisor} {period}"}
+{"text": "Which supervisor manages Tika Ram", "intent": "SUPERVISOR_ANALYSIS", "entities": {"tika ram": "salesman"}, "style": "clean", "group": "clean", "frame": "which supervisor manages {salesman}"}
+{"text": "Which supervisor manages Zeyad", "intent": "SUPERVISOR_ANALYSIS", "entities": {"zeyad": "salesman"}, "style": "clean", "group": "clean", "frame": "which supervisor manages {salesman}"}
+{"text": "hany ali and his team yesterday", "intent": "SUPERVISOR_ANALYSIS", "entities": {"hany ali": "salesman|supervisor"}, "style": "casual", "group": "clean", "frame": "{supervisor} and his team {period}"}
+{"text": "Target for cake bar", "intent": "TARGET_ANALYSIS", "entities": {"cake bar": "product"}, "style": "clean", "group": "clean", "frame": "target for {product} {period}"}
+{"text": "Al Qassim traget", "intent": "TARGET_ANALYSIS", "entities": {"al qassim": "area|customer"}, "style": "typo", "group": "clean", "frame": "{area} target"}
+{"text": "jubail target asap", "intent": "TARGET_ANALYSIS", "entities": {"jubail": "area"}, "style": "short", "group": "clean", "frame": "{area} target"}
+{"text": "total target across all channels last month", "intent": "TARGET_ANALYSIS", "entities": {}, "style": "casual", "group": "no_names", "frame": "total target across all channels {period}"}
+{"text": "jubail target", "intent": "TARGET_ANALYSIS", "entities": {"jubail": "area"}, "style": "short", "group": "clean", "frame": "{area} target"}
+{"text": "Total target across all channels", "intent": "TARGET_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "total target across all channels {period}"}
+{"text": "Jubayl target", "intent": "TARGET_ANALYSIS", "entities": {"jubayl": "area"}, "style": "short", "group": "clean", "frame": "{area} target"}
+{"text": "what number has nasser ali been given", "intent": "TARGET_ANALYSIS", "entities": {"nasser ali": "salesman"}, "style": "casual", "group": "clean", "frame": "what number has {salesman} been given"}
+{"text": "Target for petit pain this week", "intent": "TARGET_ANALYSIS", "entities": {"petit pain": "product"}, "style": "clean", "group": "clean", "frame": "target for {product} {period}"}
+{"text": "buraida taget", "intent": "TARGET_ANALYSIS", "entities": {"buraida": "area"}, "style": "typo", "group": "clean", "frame": "{area} target"}
+{"text": "Allowed return percentage for Mecatherm", "intent": "TARGET_ANALYSIS", "entities": {"mecatherm": "category"}, "style": "clean", "group": "clean", "frame": "allowed return percentage for {category}"}
+{"text": "salam, total taregt across all channels last quarter", "intent": "TARGET_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "total target across all channels {period}"}
+{"text": "Hello, target for premium pain in the last 7 days", "intent": "TARGET_ANALYSIS", "entities": {"premium pain": "product"}, "style": "clean", "group": "clean", "frame": "target for {product} {period}"}
+{"text": "Burayda target", "intent": "TARGET_ANALYSIS", "entities": {"burayda": "area"}, "style": "short", "group": "clean", "frame": "{area} target"}
+{"text": "What is the yearly budget for Corn Tortilla Fresh", "intent": "TARGET_ANALYSIS", "entities": {"corn tortilla fresh": "product"}, "style": "clean", "group": "clean", "frame": "what is the yearly budget for {product}"}
+{"text": "what is the overall company traget in the last 7 days", "intent": "TARGET_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "what is the overall company target {period}"}
+{"text": "Target for panini bread ytd", "intent": "TARGET_ANALYSIS", "entities": {"panini bread": "product"}, "style": "clean", "group": "clean", "frame": "target for {product} {period}"}
+{"text": "What is the yearly budget for Turkey And Ham?", "intent": "TARGET_ANALYSIS", "entities": {"turkey": "product"}, "style": "clean", "group": "clean", "frame": "what is the yearly budget for {product}"}
+{"text": "Salam, total target across all channels during ramadan", "intent": "TARGET_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "total target across all channels {period}"}
+{"text": "what is the yearly budget for werther soft", "intent": "TARGET_ANALYSIS", "entities": {"werther soft": "product"}, "style": "casual", "group": "clean", "frame": "what is the yearly budget for {product}"}
+{"text": "total target across all channels since the start of the month asap", "intent": "TARGET_ANALYSIS", "entities": {}, "style": "casual", "group": "no_names", "frame": "total target across all channels {period}"}
+{"text": "Hello, wat number has Saheed been given", "intent": "TARGET_ANALYSIS", "entities": {"saheed": "salesman"}, "style": "sms", "group": "clean", "frame": "what number has {salesman} been given"}
+{"text": "total targget across all channels in the last 30 days", "intent": "TARGET_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "total target across all channels {period}"}
+{"text": "Target for fonte pizza", "intent": "TARGET_ANALYSIS", "entities": {"fonte pizza": "product"}, "style": "clean", "group": "clean", "frame": "target for {product} {period}"}
+{"text": "target for brown sliced this month", "intent": "TARGET_ANALYSIS", "entities": {"brown sliced": "product"}, "style": "casual", "group": "clean", "frame": "target for {product} {period}"}
+{"text": "Hey, wat number has Mukarram Siddiqui Muftah Ahmad been given", "intent": "TARGET_ANALYSIS", "entities": {"mukarram siddiqui muftah ahmad": "salesman"}, "style": "sms", "group": "clean", "frame": "what number has {salesman} been given"}
+{"text": "What number has Abdelkhalek been given", "intent": "TARGET_ANALYSIS", "entities": {"abdelkhalek": "salesman"}, "style": "clean", "group": "clean", "frame": "what number has {salesman} been given"}
+{"text": "What number has Abdelkhalek Arafat Metwally been given", "intent": "TARGET_ANALYSIS", "entities": {"abdelkhalek arafat metwally": "salesman"}, "style": "clean", "group": "clean", "frame": "what number has {salesman} been given"}
+{"text": "what is the yearly budget for cup cake vanilla", "intent": "TARGET_ANALYSIS", "entities": {"cup cake vanilla": "product"}, "style": "casual", "group": "clean", "frame": "what is the yearly budget for {product}"}
+{"text": "What is the overall company target during ramadan", "intent": "TARGET_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "what is the overall company target {period}"}
+{"text": "r we behind tagret since the start of the month", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "are we behind target {period}"}
+{"text": "achievement? show the summary", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "short", "group": "no_names", "frame": "achievement?"}
+{"text": "Are we behind target during ramadan", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "are we behind target {period}"}
+{"text": "are we behind target in the last 7 days", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "casual", "group": "no_names", "frame": "are we behind target {period}"}
+{"text": "are we behind target this year", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "casual", "group": "no_names", "frame": "are we behind target {period}"}
+{"text": "Achieevment?", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "achievement?"}
+{"text": "are we behind target for the first half", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "casual", "group": "no_names", "frame": "are we behind target {period}"}
+{"text": "Which areas are below target in may", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "which areas are below target {period}"}
+{"text": "Which areas r below target in the last 7 days?", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "which areas are below target {period}"}
+{"text": "R we behind target today", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "are we behind target {period}"}
+{"text": "Achievemennt?", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "achievement?"}
+{"text": "which areas r below target so far this month", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "which areas are below target {period}"}
+{"text": "R we behind target this month?", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "are we behind target {period}"}
+{"text": "are we behind target last quarter", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "casual", "group": "no_names", "frame": "are we behind target {period}"}
+{"text": "Are we behind target this month?", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "are we behind target {period}"}
+{"text": "R we behind trget yesterday", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "are we behind target {period}"}
+{"text": "R we behind taret last quarter", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "are we behind target {period}"}
+{"text": "which areas are below target last month with a breakdown", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "casual", "group": "no_names", "frame": "which areas are below target {period}"}
+{"text": "R we behind trget this month", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "are we behind target {period}"}
+{"text": "Are we behind target this month", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "are we behind target {period}"}
+{"text": "good morning, which areas are below target in the last 30 days", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "casual", "group": "no_names", "frame": "which areas are below target {period}"}
+{"text": "Are we behind target for june 2026 thanks", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "are we behind target {period}"}
+{"text": "Good morning, are we behind target show the summary?", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "are we behind target {period}"}
+{"text": "R we behind target last month", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "are we behind target {period}"}
+{"text": "which areas are below tagret last quarter", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "which areas are below target {period}"}
+{"text": "Achevement?", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "achievement?"}
+{"text": "achievment?", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "achievement?"}
+{"text": "Which areas r below target in may", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "sms", "group": "no_names", "frame": "which areas are below target {period}"}
+{"text": "Which areas are below taregt in the last 7 days", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "typo", "group": "no_names", "frame": "which areas are below target {period}"}
+{"text": "Good morning, which areas are below target q2", "intent": "ACHIEVEMENT_ANALYSIS", "entities": {}, "style": "clean", "group": "no_names", "frame": "which areas are below target {period}"}

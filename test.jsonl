@@ -1,0 +1,330 @@
+{"text": "What are Sara's sales last week?", "intent": "SALESMAN_ANALYSIS"}
+{"text": "How much revenue did Priya generate January 2026?", "intent": "SALESMAN_ANALYSIS"}
+{"text": "Show product-wise sales for May.", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Show customer-wise sales last week.", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Show sales by supervisor February 2026.", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "How did White Bread perform 2026?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "That's great?", "intent": "SMALL_TALK"}
+{"text": "Show sales by supervisor July.", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "Give me regional sales for this month.", "intent": "REGION_ANALYSIS"}
+{"text": "Which product had the highest sales Q1 2026?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Who are you for the sales dashboard?", "intent": "IDENTITY_QUERY"}
+{"text": "How did sales change in April?", "intent": "SALES_COMPARISON"}
+{"text": "How much net sales did the sales manager's team generate Q2 2026?", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "Show sales for our largest customers Q2 2026.", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Compare the sales of Kumar and Fatima January 2026.", "intent": "SALES_COMPARISON"}
+{"text": "What was the target for Private Label last year?", "intent": "TARGET_ANALYSIS"}
+{"text": "Compare sales in December with the previous period.", "intent": "SALES_COMPARISON"}
+{"text": "Great, thank you Give me a breakdown?", "intent": "SMALL_TALK"}
+{"text": "Show the sales trend for Region A June.", "intent": "REGION_ANALYSIS"}
+{"text": "How did total sales perform December?", "intent": "SALES_ANALYSIS"}
+{"text": "List sales targets by channel last week.", "intent": "TARGET_ANALYSIS"}
+{"text": "What is your purpose with a trend?", "intent": "IDENTITY_QUERY"}
+{"text": "How did Toast Bread perform September?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Which region had the lowest sales last month?", "intent": "REGION_ANALYSIS"}
+{"text": "What was the target for Private Label February?", "intent": "TARGET_ANALYSIS"}
+{"text": "How much net sales did the sales manager's team generate June?", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "Show gross sales for Region A yesterday.", "intent": "REGION_ANALYSIS"}
+{"text": "Give me a salesman-wise sales report August.", "intent": "SALESMAN_ANALYSIS"}
+{"text": "What is the target for January?", "intent": "TARGET_ANALYSIS"}
+{"text": "Can you explain what you are designed for Please show the summary?", "intent": "IDENTITY_QUERY"}
+{"text": "Thank you Please show the summary?", "intent": "SMALL_TALK"}
+{"text": "Which product had the highest sales Q2 2026?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Compare sales across all regions yesterday.", "intent": "REGION_ANALYSIS"}
+{"text": "What is Ahamed's contribution to total sales February 2026?", "intent": "SALESMAN_ANALYSIS"}
+{"text": "Thanks and highlight the top performers?", "intent": "SMALL_TALK"}
+{"text": "What percentage of target did David achieve January 2026?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "How much did each customer spend March?", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Which products had the most returns this month?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Did Anita achieve their target last month?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "How much more sales are needed to meet the target July?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "Show sales by region this month.", "intent": "REGION_ANALYSIS"}
+{"text": "Which region contributed most to revenue today?", "intent": "REGION_ANALYSIS"}
+{"text": "What is the total sales target across all channels this week?", "intent": "TARGET_ANALYSIS"}
+{"text": "What is the percentage change in sales from last month to today?", "intent": "SALES_COMPARISON"}
+{"text": "How did total sales perform February 2026?", "intent": "SALES_ANALYSIS"}
+{"text": "Compare sales in May with the previous period.", "intent": "SALES_COMPARISON"}
+{"text": "What was the target for Private Label March?", "intent": "TARGET_ANALYSIS"}
+{"text": "Compare Mohammed and John November.", "intent": "SALESMAN_ANALYSIS"}
+{"text": "Which product contributed most to total sales last week?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Are you able to answer business questions?", "intent": "IDENTITY_QUERY"}
+{"text": "Show overall sales for October.", "intent": "SALES_ANALYSIS"}
+{"text": "How much net sales did the regional manager's team generate May?", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "Which region had the highest target achievement Q2 2026?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "Show target versus actual sales June.", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "Show sales by supervisor 2025.", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "Show the target for Riyadh October.", "intent": "TARGET_ANALYSIS"}
+{"text": "What is the sales contribution of the north supervisor July?", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "What is the sales contribution of the north supervisor November?", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "What are you including totals?", "intent": "IDENTITY_QUERY"}
+{"text": "How much of the target was achieved today?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "What is the percentage change in sales from last month to this week?", "intent": "SALES_COMPARISON"}
+{"text": "How much more sales are needed to meet the target October?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "What is the target for the regional supervisor July?", "intent": "TARGET_ANALYSIS"}
+{"text": "What were the sales of Flatbread yesterday?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "How much did each customer spend April?", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Which period had higher sales, December or the previous period?", "intent": "SALES_COMPARISON"}
+{"text": "You're helpful and highlight the top performers?", "intent": "SMALL_TALK"}
+{"text": "Show targets by region Q2 2026.", "intent": "TARGET_ANALYSIS"}
+{"text": "Which supervisor has the highest-performing team yesterday?", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "How many unique customers bought products February 2026?", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Which customers purchased the most November?", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Show the target for Chennai November.", "intent": "TARGET_ANALYSIS"}
+{"text": "Rank salesmen by target achievement percentage last month.", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "What is the target for the regional supervisor January?", "intent": "TARGET_ANALYSIS"}
+{"text": "Compare Private Label and Private Label sales January 2026.", "intent": "SALES_COMPARISON"}
+{"text": "Show sales for active customers last month.", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Break down sales by region and channel January 2026.", "intent": "REGION_ANALYSIS"}
+{"text": "Which region contributed most to revenue yesterday?", "intent": "REGION_ANALYSIS"}
+{"text": "How many unique customers bought products Q2 2026?", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Show daily sales for December.", "intent": "SALES_ANALYSIS"}
+{"text": "Which products had the most returns last month?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Can you explain what you are designed for Give me a breakdown?", "intent": "IDENTITY_QUERY"}
+{"text": "Great", "intent": "SMALL_TALK"}
+{"text": "What can you help me with for the current period?", "intent": "IDENTITY_QUERY"}
+{"text": "Which products sold the most in February?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "What is the target for Horeca in Mumbai last month?", "intent": "TARGET_ANALYSIS"}
+{"text": "Which salesman had the lowest sales Q2 2026?", "intent": "SALESMAN_ANALYSIS"}
+{"text": "Show David's net sales for this year.", "intent": "SALESMAN_ANALYSIS"}
+{"text": "What is your purpose by month?", "intent": "IDENTITY_QUERY"}
+{"text": "Show the difference in sales between October and last year.", "intent": "SALES_COMPARISON"}
+{"text": "Have a good evening Give me a breakdown?", "intent": "SMALL_TALK"}
+{"text": "How much did we sell April?", "intent": "SALES_ANALYSIS"}
+{"text": "What was the best-selling product May?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "What can you help me with in descending order?", "intent": "IDENTITY_QUERY"}
+{"text": "Which region had the lowest sales May?", "intent": "REGION_ANALYSIS"}
+{"text": "What percentage of target did the salesman achieve?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "Hello in descending order?", "intent": "SMALL_TALK"}
+{"text": "Show targets by region this year.", "intent": "TARGET_ANALYSIS"}
+{"text": "Compare Mohammed and John this week.", "intent": "SALESMAN_ANALYSIS"}
+{"text": "Okay, got it?", "intent": "SMALL_TALK"}
+{"text": "Which supervisor's team generated the most sales May?", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "Rank customers by net sales Q2 2026.", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Show product-wise sales for November.", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Hi Show the detailed results?", "intent": "SMALL_TALK"}
+{"text": "Thank you Include the overall total?", "intent": "SMALL_TALK"}
+{"text": "Compare the sales of Anita and Priya last week.", "intent": "SALES_COMPARISON"}
+{"text": "What is each customer's contribution to sales this month?", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Which supervisor had the lowest sales December?", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "What is the target achievement for Horeca October?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "Thank you?", "intent": "SMALL_TALK"}
+{"text": "How did Ahamed perform December?", "intent": "SALESMAN_ANALYSIS"}
+{"text": "How much revenue did Fatima generate last month?", "intent": "SALESMAN_ANALYSIS"}
+{"text": "How much net sales did we make in June?", "intent": "SALES_ANALYSIS"}
+{"text": "What is the sales contribution of the sales supervisor April?", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "Show sales by salesman January.", "intent": "SALESMAN_ANALYSIS"}
+{"text": "Show gross sales for Horeca January.", "intent": "SALES_ANALYSIS"}
+{"text": "Show achievement percentage by salesman yesterday.", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "Compare Region A vs Region B.", "intent": "SALES_COMPARISON"}
+{"text": "Which region had the highest target achievement September?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "Give me a salesman-wise sales report this month.", "intent": "SALESMAN_ANALYSIS"}
+{"text": "Rank customers by net sales December.", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "How did the regional manager perform November?", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "Show targets by region February.", "intent": "TARGET_ANALYSIS"}
+{"text": "Which salesman achieved the highest sales September?", "intent": "SALESMAN_ANALYSIS"}
+{"text": "What were sales in the south zone May?", "intent": "REGION_ANALYSIS"}
+{"text": "Show daily sales for June.", "intent": "SALES_ANALYSIS"}
+{"text": "Give me a salesman-wise sales report March.", "intent": "SALESMAN_ANALYSIS"}
+{"text": "How far are we from reaching the target October?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "Who are the biggest buyers of Arabic Bread this year?", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "List sales targets by channel yesterday.", "intent": "TARGET_ANALYSIS"}
+{"text": "What kind of questions can I ask you with a detailed breakdown?", "intent": "IDENTITY_QUERY"}
+{"text": "Show the top 10 customers by sales August.", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "How many customers bought White Bread December?", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "What is the total sales target across all channels last month?", "intent": "TARGET_ANALYSIS"}
+{"text": "Are you able to answer business questions for the sales dashboard?", "intent": "IDENTITY_QUERY"}
+{"text": "Show target versus actual sales September.", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "Give me regional sales for 2026.", "intent": "REGION_ANALYSIS"}
+{"text": "How much gross sales did Pita Bread generate April?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "What are Sara's sales last year?", "intent": "SALESMAN_ANALYSIS"}
+{"text": "How did total sales perform March?", "intent": "SALES_ANALYSIS"}
+{"text": "Can you explain what you are designed for with the total value?", "intent": "IDENTITY_QUERY"}
+{"text": "How did the sales manager perform August?", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "Can you explain what you are designed for and highlight the top performers?", "intent": "IDENTITY_QUERY"}
+{"text": "Perfect Include the overall total?", "intent": "SMALL_TALK"}
+{"text": "What is Ahamed's contribution to total sales Q2 2026?", "intent": "SALESMAN_ANALYSIS"}
+{"text": "Compare January and February sales.", "intent": "SALES_COMPARISON"}
+{"text": "Show the sales trend for Mohammed November.", "intent": "SALESMAN_ANALYSIS"}
+{"text": "Show overall sales for September.", "intent": "SALES_ANALYSIS"}
+{"text": "Compare Bangalore and Jeddah sales September.", "intent": "SALES_COMPARISON"}
+{"text": "How much gross sales did Whole Wheat Bread generate this week?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "How many unique customers bought products 2026?", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "How many customers bought White Bread Q2 2026?", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Which supervisor's team generated the most sales June?", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "Rank products by net sales 2025.", "intent": "PRODUCT_ANALYSIS"}
+{"text": "What is the sales target for last month?", "intent": "TARGET_ANALYSIS"}
+{"text": "Rank supervisors by net sales last week.", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "How much revenue did Priya generate this week?", "intent": "SALESMAN_ANALYSIS"}
+{"text": "Show the top 10 customers by sales last year.", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "What is the percentage change in sales from last month to Q1 2026?", "intent": "SALES_COMPARISON"}
+{"text": "Did Kumar achieve their target this year?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "Compare the sales of Kumar and Fatima today.", "intent": "SALES_COMPARISON"}
+{"text": "Great, thank you with a ranking?", "intent": "SMALL_TALK"}
+{"text": "Hello Please show the summary?", "intent": "SMALL_TALK"}
+{"text": "Show sales for each supervisor's team May.", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "Much appreciated with the percentage contribution?", "intent": "SMALL_TALK"}
+{"text": "Which products had the most returns January?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Show the top 10 products by sales for last month.", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Show gross sales by product January 2026.", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Understood Include the overall total?", "intent": "SMALL_TALK"}
+{"text": "What is the target achievement for Horeca September?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "Show year-over-year sales growth for October.", "intent": "SALES_COMPARISON"}
+{"text": "What is your name for the current period?", "intent": "IDENTITY_QUERY"}
+{"text": "Thanks a lot with a ranking?", "intent": "SMALL_TALK"}
+{"text": "Are you an AI assistant with a ranking?", "intent": "IDENTITY_QUERY"}
+{"text": "Did we hit the sales target Q1 2026?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "What is your purpose and highlight the top performers?", "intent": "IDENTITY_QUERY"}
+{"text": "What is your name by month?", "intent": "IDENTITY_QUERY"}
+{"text": "What target was set for Arabic Bread in Q1 2026?", "intent": "TARGET_ANALYSIS"}
+{"text": "Which salesman had the lowest sales yesterday?", "intent": "SALESMAN_ANALYSIS"}
+{"text": "Show overall sales for this week.", "intent": "SALES_ANALYSIS"}
+{"text": "Show overall sales for December.", "intent": "SALES_ANALYSIS"}
+{"text": "Break down sales by channel February 2026.", "intent": "SALES_ANALYSIS"}
+{"text": "How did the regional manager perform May?", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "Show returns for Brown Bread January.", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Show the sales trend for Region A February 2026.", "intent": "REGION_ANALYSIS"}
+{"text": "Which customers bought the most products 2026?", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Break down sales by region and channel February.", "intent": "REGION_ANALYSIS"}
+{"text": "Give me the target breakdown for January 2026.", "intent": "TARGET_ANALYSIS"}
+{"text": "Who are the biggest buyers of Arabic Bread this week?", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "How are you and highlight the top performers?", "intent": "SMALL_TALK"}
+{"text": "Compare Private Label and Private Label sales January.", "intent": "SALES_COMPARISON"}
+{"text": "What's up with the percentage contribution?", "intent": "SMALL_TALK"}
+{"text": "Compare Region B and the south zone sales July.", "intent": "SALES_COMPARISON"}
+{"text": "Break down sales by channel January.", "intent": "SALES_ANALYSIS"}
+{"text": "Show the sales trend for July.", "intent": "SALES_ANALYSIS"}
+{"text": "What do you do with a ranking?", "intent": "IDENTITY_QUERY"}
+{"text": "What was the best-selling product December?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Which region had the lowest sales this month?", "intent": "REGION_ANALYSIS"}
+{"text": "What is the target for the south supervisor December?", "intent": "TARGET_ANALYSIS"}
+{"text": "Show the target for the western region September.", "intent": "TARGET_ANALYSIS"}
+{"text": "Show gross sales for Jeddah this year.", "intent": "REGION_ANALYSIS"}
+{"text": "Show sales by region February.", "intent": "REGION_ANALYSIS"}
+{"text": "Did we hit quota?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "What is your name Give me a breakdown?", "intent": "IDENTITY_QUERY"}
+{"text": "Which customers generated the highest revenue yesterday?", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "List customers who purchased Brown Bread March.", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Good evening Please show the summary?", "intent": "SMALL_TALK"}
+{"text": "Show overall sales for last week.", "intent": "SALES_ANALYSIS"}
+{"text": "What are you with a trend summary?", "intent": "IDENTITY_QUERY"}
+{"text": "Rank products by net sales January 2026.", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Great, thank you and highlight the top performers?", "intent": "SMALL_TALK"}
+{"text": "What percentage of target did John achieve Q2 2026?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "What were sales in Region A yesterday?", "intent": "REGION_ANALYSIS"}
+{"text": "What were sales in Mumbai August?", "intent": "REGION_ANALYSIS"}
+{"text": "Show sales by salesman.", "intent": "SALESMAN_ANALYSIS"}
+{"text": "What is the Flatbread target last week?", "intent": "TARGET_ANALYSIS"}
+{"text": "Show gross sales by product September.", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Which products had the most returns February?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Show gross sales by supervisor October.", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "What is the target for the south supervisor last month?", "intent": "TARGET_ANALYSIS"}
+{"text": "Show achievement percentage by salesman last year.", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "See you later and highlight the top performers?", "intent": "SMALL_TALK"}
+{"text": "Show sales for new customers February 2026.", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Show John's net sales for Q2 2026.", "intent": "SALESMAN_ANALYSIS"}
+{"text": "Show sales by region June.", "intent": "REGION_ANALYSIS"}
+{"text": "What is your purpose Show the detailed results?", "intent": "IDENTITY_QUERY"}
+{"text": "Which customers purchased the most October?", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "What is the sales contribution by region January 2026.", "intent": "REGION_ANALYSIS"}
+{"text": "Which region had the highest sales January 2026?", "intent": "REGION_ANALYSIS"}
+{"text": "What is your purpose?", "intent": "IDENTITY_QUERY"}
+{"text": "Did we hit the sales target June?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "Rank all regions by net sales Q1 2026.", "intent": "REGION_ANALYSIS"}
+{"text": "Are you able to answer business questions for the current period?", "intent": "IDENTITY_QUERY"}
+{"text": "Show target versus actual sales July.", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "Show product-wise sales for Q1 2026.", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Compare supervisor performance this week.", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "Show gross sales for Horeca last month.", "intent": "SALES_ANALYSIS"}
+{"text": "Show sales performance for each salesman February.", "intent": "SALESMAN_ANALYSIS"}
+{"text": "How much more sales are needed to meet the target this year?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "Compare sales in April with the previous period.", "intent": "SALES_COMPARISON"}
+{"text": "Show gross sales by supervisor last month.", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "Compare retail and wholesale.", "intent": "SALES_COMPARISON"}
+{"text": "Show sales performance for each salesman this week.", "intent": "SALESMAN_ANALYSIS"}
+{"text": "Show the sales trend for last week.", "intent": "SALES_ANALYSIS"}
+{"text": "How many unique customers bought products November?", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Show daily sales for Q1 2026.", "intent": "SALES_ANALYSIS"}
+{"text": "Great, thank you Show the detailed results?", "intent": "SMALL_TALK"}
+{"text": "Show sales for customers in Chennai Q1 2026.", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Show the difference in sales between last month and last year.", "intent": "SALES_COMPARISON"}
+{"text": "How much did sales increase or decrease last month?", "intent": "SALES_COMPARISON"}
+{"text": "Which products sold the most in April?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Thank you", "intent": "SMALL_TALK"}
+{"text": "Break down sales by channel last month.", "intent": "SALES_ANALYSIS"}
+{"text": "Compare Whole Wheat Bread sales across 2025.", "intent": "SALES_COMPARISON"}
+{"text": "Can you explain what you are designed for with the percentage contribution?", "intent": "IDENTITY_QUERY"}
+{"text": "Which salesman had the lowest sales January 2026?", "intent": "SALESMAN_ANALYSIS"}
+{"text": "What percentage of target did David achieve May?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "List customers who purchased Brown Bread November.", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Give me the sales summary for August.", "intent": "SALES_ANALYSIS"}
+{"text": "Show gross sales by supervisor January 2026.", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "Show gross sales by supervisor August.", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "What was the target for Private Label December?", "intent": "TARGET_ANALYSIS"}
+{"text": "Talk to you later with a trend?", "intent": "SMALL_TALK"}
+{"text": "What can you help me with with the percentage contribution?", "intent": "IDENTITY_QUERY"}
+{"text": "Nice Please show the summary?", "intent": "SMALL_TALK"}
+{"text": "Show the target for the north region August.", "intent": "TARGET_ANALYSIS"}
+{"text": "What is each customer's contribution to sales?", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Show the top 10 products by sales for February 2026.", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Show overall sales for Q2 2026.", "intent": "SALES_ANALYSIS"}
+{"text": "Show customer-wise sales last year.", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "How is the south supervisor performing December?", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "What were total sales in the eastern region?", "intent": "REGION_ANALYSIS"}
+{"text": "Which products sold the most in September?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Show gross sales for Jeddah September.", "intent": "REGION_ANALYSIS"}
+{"text": "What is the total revenue for yesterday?", "intent": "SALES_ANALYSIS"}
+{"text": "Compare sales across all regions this week.", "intent": "REGION_ANALYSIS"}
+{"text": "What can you help with with a detailed breakdown?", "intent": "IDENTITY_QUERY"}
+{"text": "Show sales for each supervisor's team yesterday.", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "What were sales in November?", "intent": "SALES_ANALYSIS"}
+{"text": "Show year-over-year sales growth for November.", "intent": "SALES_COMPARISON"}
+{"text": "Did we hit the sales target Q2 2026?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "What is each customer's contribution to sales October?", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Can you help me analyze sales Include the overall total?", "intent": "IDENTITY_QUERY"}
+{"text": "Hi Include the overall total?", "intent": "SMALL_TALK"}
+{"text": "Compare supervisor performance February.", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "Show sales performance for each region 2025.", "intent": "REGION_ANALYSIS"}
+{"text": "Show target versus actual sales December.", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "What is the sales target for February?", "intent": "TARGET_ANALYSIS"}
+{"text": "What is the total sales target across all channels November?", "intent": "TARGET_ANALYSIS"}
+{"text": "Which product had the highest sales June?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "What is Rahul's contribution to total sales this year?", "intent": "SALESMAN_ANALYSIS"}
+{"text": "What is the target achievement for Horeca last month?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "Who is the top-performing salesman 2026?", "intent": "SALESMAN_ANALYSIS"}
+{"text": "What are you Show the detailed results?", "intent": "IDENTITY_QUERY"}
+{"text": "Goodbye Please show the summary?", "intent": "SMALL_TALK"}
+{"text": "Show sales achievement by supervisor this week.", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "Which region had the lowest sales Q2 2026?", "intent": "REGION_ANALYSIS"}
+{"text": "What is the achievement percentage for last month?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "How far are we from reaching the target Q1 2026?", "intent": "ACHIEVEMENT_ANALYSIS"}
+{"text": "Show daily sales for July.", "intent": "SALES_ANALYSIS"}
+{"text": "Show year-over-year sales growth for 2026.", "intent": "SALES_COMPARISON"}
+{"text": "Show the difference in sales between September and last year.", "intent": "SALES_COMPARISON"}
+{"text": "Summarize our sales performance June.", "intent": "SALES_ANALYSIS"}
+{"text": "What were sales in Jeddah this year?", "intent": "REGION_ANALYSIS"}
+{"text": "What was the target for Private Label August?", "intent": "TARGET_ANALYSIS"}
+{"text": "How much did we sell this week?", "intent": "SALES_ANALYSIS"}
+{"text": "How much gross sales did Pita Bread generate October?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "Show the sales trend by supervisor July.", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "Show sales for each supervisor's team April.", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "Show gross sales for Mumbai last week.", "intent": "REGION_ANALYSIS"}
+{"text": "Show sales performance for each salesman 2025.", "intent": "SALESMAN_ANALYSIS"}
+{"text": "Compare Whole Wheat Bread sales across January.", "intent": "SALES_COMPARISON"}
+{"text": "How did sales change in Q2 2026?", "intent": "SALES_COMPARISON"}
+{"text": "What were sales in last month?", "intent": "SALES_ANALYSIS"}
+{"text": "Show sales performance for each salesman last month.", "intent": "SALESMAN_ANALYSIS"}
+{"text": "What is the total sales target across all channels October?", "intent": "TARGET_ANALYSIS"}
+{"text": "Show the sales trend for Mohammed 2025.", "intent": "SALESMAN_ANALYSIS"}
+{"text": "What were the sales figures for last month?", "intent": "SALES_ANALYSIS"}
+{"text": "Compare Bangalore and Jeddah sales January.", "intent": "SALES_COMPARISON"}
+{"text": "What is the target for the regional supervisor this year?", "intent": "TARGET_ANALYSIS"}
+{"text": "What is the sales contribution of the north supervisor this year?", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "Tell me about your capabilities in the dashboard?", "intent": "IDENTITY_QUERY"}
+{"text": "How much revenue did Fatima generate last week?", "intent": "SALESMAN_ANALYSIS"}
+{"text": "Thanks a lot Give me a breakdown?", "intent": "SMALL_TALK"}
+{"text": "What were the sales volume June?", "intent": "SALES_ANALYSIS"}
+{"text": "Which supervisor has the highest-performing team last month?", "intent": "SUPERVISOR_ANALYSIS"}
+{"text": "What were the sales of Burger Buns this month?", "intent": "PRODUCT_ANALYSIS"}
+{"text": "what is your pourpose", "intent": "IDENTITY_QUERY"}
+{"text": "What is each customer's contribution to sales May?", "intent": "CUSTOMER_ANALYSIS"}
+{"text": "Compare Region B and the south zone sales this year.", "intent": "SALES_COMPARISON"}
